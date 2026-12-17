@@ -624,6 +624,23 @@
     "maxTokens": 0
   },
   {
+    "id": "accounts/fireworks/models/minimax-m4",
+    "name": "MiniMax M4",
+    "reasoning": false,
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 0
+  },
+  {
     "id": "accounts/fireworks/models/muse-glimmer-30b",
     "name": "Muse Glimmer 30B",
     "reasoning": false,
