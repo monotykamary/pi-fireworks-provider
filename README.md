@@ -140,7 +140,7 @@ pi
 | Qwen3 VL 30B A3B Thinking | Text + Image | 262K | 33K | $0.50 | $0.50 |
 | Qwen3.8 Max | Text | 262K | 131K | $2.00 | $6.00 |
 | Qwen3.8-2.4T-A95B | Text | 262K | 131K | — | — |
-| Qwen4 Max | Text + Image | 262K | 0 | — | — |
+| Qwen4 Max | Text + Image | 1.0M | 0 | — | — |
 | Rune 26B-A4B | Text | 262K | 0 | — | — |
 *Costs are per million tokens. Prices subject to change - check [fireworks.ai](https://fireworks.ai) for current pricing.*
 
