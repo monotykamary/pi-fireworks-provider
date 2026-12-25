@@ -164,6 +164,22 @@
     "maxTokens": 0
   },
   {
+    "id": "accounts/fireworks/models/drex",
+    "name": "Drex",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 262144,
+    "maxTokens": 0
+  },
+  {
     "id": "accounts/fireworks/models/ember-1",
     "name": "Ember-1",
     "reasoning": false,
@@ -295,6 +311,23 @@
   {
     "id": "accounts/fireworks/models/glm-5p3-flash",
     "name": "GLM 5.3 Flash",
+    "reasoning": false,
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 1048576,
+    "maxTokens": 0
+  },
+  {
+    "id": "accounts/fireworks/models/glm-5p4",
+    "name": "GLM-5.4",
     "reasoning": false,
     "input": [
       "text",
