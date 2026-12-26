@@ -392,6 +392,23 @@
     "maxTokens": 0
   },
   {
+    "id": "accounts/fireworks/models/hy4p1-flash",
+    "name": "HY4.1 Flash",
+    "reasoning": false,
+    "input": [
+      "text",
+      "image"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 524288,
+    "maxTokens": 0
+  },
+  {
     "id": "accounts/fireworks/models/inkling",
     "name": "Inkling",
     "reasoning": false,
